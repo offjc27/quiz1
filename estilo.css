@@ -1,0 +1,32 @@
+body{
+    background-color: #bebebe;
+}
+h1{
+    color: #000000;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+}
+p{
+    color: #000000;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.5;
+}
+li{
+    color: #000000;
+    font-family: 'Arial', sans-serif;
+}
+div{
+    margin: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+.orange{
+    color: #ff6600;
+    font-family: 'Arial', sans-serif;
+}
+.red{
+    color: #ff0000;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+}
